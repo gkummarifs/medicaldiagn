@@ -15,8 +15,8 @@ if st.button("Get Diagnosis"):
 #* THIS IS THE CODE USED FOR CALLING API, THIS IS THE ONLY 3 LINES OF CODE ACTUALLY NEEDED
     try:
         response = requests.post(
-            # "https://medidiag.onrender.com/diagnose/invoke",
-            "http://127.0.0.1:8001/diagnose/invoke",
+            "https://medicaldiagn.onrender.com/diagnose/invoke",
+            #"http://127.0.0.1:8001/diagnose/invoke",
             
             ##* OR
             
