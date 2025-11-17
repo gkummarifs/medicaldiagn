@@ -1,0 +1,6 @@
+.env
+_pycache
+*.docx
+venvage2e
+output_upon execution.docx
+openai_client.py

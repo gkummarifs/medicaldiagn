@@ -1,0 +1,9 @@
+fastapi ##! Used to build APIs
+uvicorn ##! Used to execute/expose APIs build with th help of FastAPI
+langserve ##! Used to serve all the Agents and Tools used
+langgraph
+langchain ##! Help in creating tools and Agents
+requests
+streamlit
+sse_starlette ##* Required for calling the agents
+python-dotenv
